@@ -23,11 +23,11 @@ and I am looking for my next role in IT/AI in Sweden.
 
 ## Tools I use
 
-**Languages:** Python · TypeScript · JavaScript · SQL · Bash · PowerShell
-**Web:** Next.js · React · Tailwind CSS · next-intl
-**Backend and cloud:** Supabase · Cloudflare Workers and D1 · Vercel · Resend
-**AI and automation:** Claude API · OpenAI API · n8n · Telegram bots
-**DevOps:** Git and GitHub · GitHub Actions · Linux servers (SSH, systemd)
+- **Languages:** Python · TypeScript · JavaScript · SQL · Bash · PowerShell
+- **Web:** Next.js · React · Tailwind CSS · next-intl
+- **Backend and cloud:** Supabase · Cloudflare Workers and D1 · Vercel · Resend
+- **AI and automation:** Claude API · OpenAI API · n8n · Telegram bots
+- **DevOps:** Git and GitHub · GitHub Actions · Linux servers (SSH, systemd)
 
 ## How I work
 
