@@ -23,6 +23,7 @@ by itself, with a human approval step where it matters.
 | [saliway-website](https://github.com/salaraminii/saliway-website) | Website with **Sali**, an AI chat assistant on the web and in Telegram | Next.js 16, Claude API, Supabase, Telegram Bot API |
 | [ai-opportunity-audit](https://github.com/salaraminii/ai-opportunity-audit) | Python CLI that finds where AI can save time and writes a scored report | Python, pytest, GitHub Actions |
 | [salifoods](https://github.com/salaraminii/salifoods) | B2B website with catalogue and quote flow – live at [salifoods.com](https://salifoods.com) | React 19, TypeScript, Cloudflare Workers, D1 |
+| [kd-tire-website](https://github.com/salaraminii/kd-tire-website) | Multilingual B2B catalogue (EN/FA/AR) with AI agents for SEO and site maintenance | Next.js 16, next-intl, GitHub Actions |
 | [tileco-website](https://github.com/salaraminii/tileco-website) | B2B catalogue with admin area and AI image generation | Next.js 15, Supabase, OpenAI, ComfyUI |
 
 ## Tools I use
