@@ -45,7 +45,7 @@ by itself, with a human approval step where it matters.
 
 I use AI coding assistants (Claude, ChatGPT) every day. I write the
 specification, review and test each change, and deploy and maintain
-the result.
+the result..
 
 ## Now
 
